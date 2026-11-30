@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CurrencyFix Support</title>
+<meta name="description" content="Help and contact for the CurrencyFix app: live exchange rates, a currency calculator and charts.">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  :root { --bg:#f3f6fb; --card:#ffffff; --text:#1d1d1f; --muted:#6e6e73; --line:#e1e7f0; --accent:#2a63d6; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#111214; --card:#1c1c1e; --text:#f5f5f7; --muted:#a1a1a6; --line:#2c2c2e; --accent:#6f9bff; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, "Noto Sans Hebrew", sans-serif; }
+  .wrap { max-width:720px; margin:0 auto; padding:28px 16px 48px; }
+  .lang { display:flex; justify-content:flex-end; gap:6px; margin-bottom:20px; }
+  .lang button { border:1px solid var(--line); background:var(--card); color:var(--text); padding:6px 14px; border-radius:999px; font:inherit; font-size:14px; cursor:pointer; }
+  .lang button[aria-pressed="true"] { background:var(--accent); border-color:var(--accent); color:#fff; }
+  header { display:flex; align-items:center; gap:16px; margin-bottom:24px; }
+  header img { width:64px; height:64px; border-radius:15px; box-shadow:0 2px 8px rgba(0,0,0,.12); }
+  h1 { font-size:28px; line-height:1.2; margin:0; }
+  .sub { color:var(--muted); margin:2px 0 0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px; margin-bottom:16px; }
+  h2 { font-size:19px; margin:0 0 8px; }
+  p { margin:0 0 10px; }
+  p:last-child { margin-bottom:0; }
+  .btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; padding:12px 22px; border-radius:12px; margin-top:6px; }
+  .mail { color:var(--muted); font-size:14px; margin-top:10px; }
+  details { border-top:1px solid var(--line); padding:12px 0; }
+  details:first-of-type { border-top:0; padding-top:4px; }
+  summary { font-weight:600; cursor:pointer; }
+  details p { margin:8px 0 0; color:var(--muted); }
+  a { color:var(--accent); }
+  footer { text-align:center; color:var(--muted); font-size:14px; margin-top:28px; }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="lang" dir="ltr">
+    <button type="button" data-set="en" aria-pressed="true">English</button>
+    <button type="button" data-set="he" aria-pressed="false">עברית</button>
+  </div>
+
+  <main data-lang="en" dir="ltr" lang="en">
+    <header>
+      <img src="icon.png" alt="CurrencyFix app icon">
+      <div><h1>CurrencyFix Support</h1><p class="sub">Live exchange rates, a currency calculator and charts</p></div>
+    </header>
+    <section class="card">
+      <h2>Contact us</h2>
+      <p>Have a question, found a problem or have an idea for the app? Send us an email and we will get back to you, usually within 1 to 2 business days.</p>
+      <a class="btn" href="mailto:office@gindigold.com?subject=CurrencyFix%20-%20Support">Email support</a>
+      <p class="mail"><bdi>office@gindigold.com</bdi></p>
+      <p class="mail">You can also write to us from the app: Settings, then Contact Us. The email then includes the app version and device model, which helps us look into a problem.</p>
+    </section>
+    <section class="card">
+      <h2>Common questions</h2>
+      <details><summary>How do I change the currencies?</summary><p>Tap a currency on the display to choose from the two currency wheels, or search by name, code or country. Swipe the display sideways to swap the two currencies, or up and down to move through your favorites. To choose your favorites, open Settings, then Favorite Currencies.</p></details>
+      <details><summary>Where do the rates come from, and how often do they update?</summary><p>Rates and charts come from Yahoo Finance. While the app is open, rates update automatically every 5 minutes, and you can shake your iPhone to update at any time. Without a connection, the app uses the last rates it downloaded.</p></details>
+      <details><summary>Why is the rate different from my bank's?</summary><p>CurrencyFix shows market rates for information. Banks, card issuers and exchange offices usually add a margin or fee, so the rate they offer can be different.</p></details>
+      <details><summary>How do I add a widget?</summary><p>Touch and hold an empty area of the Home Screen or Lock Screen, tap Edit, then Add Widget, and choose CurrencyFix. A currency pair widget follows the pair in the app, or you can give it its own pair: touch and hold the widget and tap Edit Widget. Widgets refresh on their own from time to time, as iOS allows.</p></details>
+      <details><summary>How do I use the chart?</summary><p>Touch the chart to read the rate at any point, or touch with two fingers to see the change between two dates. To see it full screen, turn your iPhone sideways on the chart screen, or tap the expand button at the end of the range row.</p></details>
+      <details><summary>How do I change the language?</summary><p>CurrencyFix follows your iPhone's language. To choose a different language for the app only, open the iPhone Settings app, then Apps, CurrencyFix, Language. In the app, Settings, then Language takes you there.</p></details>
+    </section>
+    <section class="card">
+      <h2>Privacy</h2>
+      <p>CurrencyFix does not require an account and does not collect personal information. <a href="privacy.html">Read the privacy policy</a>.</p>
+    </section>
+  </main>
+
+  <main data-lang="he" dir="rtl" lang="he" hidden>
+    <header>
+      <img src="icon.png" alt="הסמל של CurrencyFix">
+      <div><h1>תמיכה ב-CurrencyFix</h1><p class="sub">שערי מטבע בזמן אמת, מחשבון המרה וגרפים</p></div>
+    </header>
+    <section class="card">
+      <h2>יצירת קשר</h2>
+      <p>יש לכם שאלה, נתקלתם בבעיה או שיש לכם רעיון לאפליקציה? כתבו לנו במייל ונחזור אליכם, בדרך כלל תוך יום או יומיים של עבודה.</p>
+      <a class="btn" href="mailto:office@gindigold.com?subject=CurrencyFix%20-%20%D7%AA%D7%9E%D7%99%D7%9B%D7%94">שליחת מייל לתמיכה</a>
+      <p class="mail"><bdi>office@gindigold.com</bdi></p>
+      <p class="mail">אפשר לכתוב לנו גם מתוך האפליקציה: הגדרות, ואז צור קשר. המייל כולל אז את גרסת האפליקציה ודגם המכשיר, וזה עוזר לנו לבדוק בעיות.</p>
+    </section>
+    <section class="card">
+      <h2>שאלות נפוצות</h2>
+      <details><summary>איך מחליפים מטבעות?</summary><p>נוגעים במטבע בתצוגה ובוחרים מתוך שני הגלגלים, או מחפשים לפי שם, קוד או מדינה. החלקה הצידה על התצוגה מחליפה בין שני המטבעות, והחלקה למעלה ולמטה עוברת בין המועדפים. את המועדפים בוחרים בהגדרות, תחת "מטבעות מועדפים".</p></details>
+      <details><summary>מאיפה מגיעים השערים וכל כמה זמן הם מתעדכנים?</summary><p>השערים והגרפים מגיעים מ-Yahoo Finance. כשהאפליקציה פתוחה, השערים מתעדכנים אוטומטית כל 5 דקות, ואפשר לנער את הטלפון לעדכון מיידי. בלי חיבור לאינטרנט, האפליקציה משתמשת בשערים האחרונים שהורדו.</p></details>
+      <details><summary>למה השער שונה מהשער בבנק?</summary><p>CurrencyFix מציגה שערי שוק לצורך מידע. בנקים, חברות כרטיסי אשראי וחלפני כספים מוסיפים בדרך כלל מרווח או עמלה, ולכן השער שהם מציעים יכול להיות שונה.</p></details>
+      <details><summary>איך מוסיפים ווידג'ט?</summary><p>לוחצים לחיצה ארוכה על אזור ריק במסך הבית או במסך הנעילה, בוחרים "עריכה" ואז "הוספת וידג'ט", ובוחרים ב-CurrencyFix. וידג'ט של צמד מטבעות מציג את הצמד שבאפליקציה, או צמד משלו: לוחצים עליו לחיצה ארוכה ובוחרים "עריכת וידג'ט". הווידג'טים מתעדכנים מעצמם מדי פעם, לפי מה ש-iOS מאפשרת.</p></details>
+      <details><summary>איך משתמשים בגרף?</summary><p>נגיעה בגרף מציגה את השער בכל נקודה, ונגיעה בשתי אצבעות מציגה את השינוי בין שני תאריכים. לגרף במסך מלא מסובבים את האייפון לרוחב במסך הגרף, או לוחצים על כפתור ההגדלה בסוף שורת הטווחים.</p></details>
+      <details><summary>איך מחליפים שפה?</summary><p>CurrencyFix מוצגת בשפה של האייפון. כדי לבחור שפה אחרת רק לאפליקציה, פותחים את אפליקציית ההגדרות של האייפון, ואז "יישומים", CurrencyFix, "שפה". בתוך האפליקציה, הגדרות ואז "שפה" מובילים לשם.</p></details>
+    </section>
+    <section class="card">
+      <h2>פרטיות</h2>
+      <p>CurrencyFix לא דורשת הרשמה ולא אוספת מידע אישי. <a href="privacy.html#he">למדיניות הפרטיות</a>.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 CurrencyFix</footer>
+</div>
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.lang button');
+    function show(lang) {
+      document.querySelectorAll('main[data-lang]').forEach(function (m) { m.hidden = m.getAttribute('data-lang') !== lang; });
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-set') === lang ? 'true' : 'false'); });
+      document.documentElement.lang = lang;
+      document.title = lang === 'he' ? 'תמיכה ב-CurrencyFix' : 'CurrencyFix Support';
+    }
+    buttons.forEach(function (b) { b.addEventListener('click', function () { show(b.getAttribute('data-set')); }); });
+    var start = (location.hash === '#he' || location.hash === '#en') ? location.hash.slice(1)
+      : ((navigator.language || '').toLowerCase().indexOf('he') === 0 ? 'he' : 'en');
+    show(start);
+  })();
+</script>
+</body>
+</html>
